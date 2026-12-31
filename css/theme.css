@@ -1,0 +1,4 @@
+:root{--bg:#1c1b19;--bg2:#24221e;--fg:#f3ead6;--accent:#e07a2f;--accent-fg:#1c1b19;--card:#26231f;--line:rgba(242,234,208,.16);--light:#f2ead0;--light-fg:#1c1b19;--header-bg:rgba(28,27,25,.92);--header-fg:#f3ead6;--footer-bg:#141311;--serif:"Oswald",sans-serif;--sans:"Source Sans 3",sans-serif;--logo-font:"Oswald",sans-serif;--ease:cubic-bezier(.22,1,.36,1);--pad:clamp(1.1rem,4vw,4.5rem);--sec:clamp(3.4rem,8vw,6.5rem);--radius:6px;--radius-btn:2px;--grain:.09;--hero-overlay:linear-gradient(180deg,rgba(18,16,14,.35),rgba(18,16,14,.82));--pattern:radial-gradient(rgba(242,234,208,.05) 1px,transparent 1px);--pattern-size:18px 18px}.logo{text-transform:uppercase;letter-spacing:.04em}
+.hero .bg{background-image:url('../img/hero.webp')}
+
+.hero .bg{background-position:center 60%}
